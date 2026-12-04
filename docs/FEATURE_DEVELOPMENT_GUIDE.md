@@ -162,7 +162,8 @@ Use `src/components/forms/contact-form.tsx` as baseline reference.
 2. Error monitoring:
    Sentry init runs in `instrument.server.mjs`.
 3. Product analytics:
-   GA4 and PostHog providers are mounted in root route.
+   The root route loads Google Tag Manager for website analytics. Configure the
+   GA4 tag in the Tag Manager container.
    Do not initialize analytics separately in random components.
 
 ## 8. Security Rules

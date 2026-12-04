@@ -14,8 +14,7 @@ Production-oriented TanStack Start starter with enterprise-grade baseline toolin
 
 - Sentry
 - Pino
-- Google Analytics 4
-- PostHog (feature flags/product analytics)
+- Google Analytics 4 through Google Tag Manager
 
 ## Security and API Governance
 

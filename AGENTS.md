@@ -484,7 +484,7 @@ npx @tanstack/router-cli@latest generate
 
 - Use `logger` from `src/lib/logger.ts`.
 - Sentry bootstrap lives in `instrument.server.mjs`.
-- GA4 and PostHog providers are mounted in root route.
+- The root route loads Google Tag Manager for website analytics. Configure the GA4 tag in the Tag Manager container.
 - Do not initialize analytics ad hoc in random components.
 
 ### Logging and Audit Standards (No separate runbook required)

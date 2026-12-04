@@ -6,20 +6,17 @@ import {
 } from '../../src/routes/-components/contact-page/contact-data'
 
 describe('contact page company information', () => {
-  it('provides distinct company contact paths', () => {
+  it('provides contact paths for sales, support, and partnerships', () => {
     expect(contactOptions.map((option) => option.title)).toEqual([
       'Talk to sales',
       'Product support',
       'Partnerships',
     ])
-    expect(new Set(contactOptions.map((option) => option.email)).size).toBe(
-      contactOptions.length,
-    )
   })
 
-  it('uses GraceNexa company email addresses', () => {
+  it('uses the same GraceNexa inbox for every contact path', () => {
     contactOptions.forEach((option) => {
-      expect(option.email).toMatch(/@gracenexa\.com$/)
+      expect(option.email).toBe('admin@cencadian.ca')
     })
   })
 

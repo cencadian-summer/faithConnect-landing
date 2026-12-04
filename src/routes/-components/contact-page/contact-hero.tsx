@@ -1,4 +1,5 @@
 import { ArrowRight, CheckCircle2 } from 'lucide-react'
+import { contactEmail } from '#/site-contact'
 
 export function ContactHero() {
   return (
@@ -22,14 +23,14 @@ export function ContactHero() {
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
-              href="mailto:sales@gracenexa.com"
+              href={`mailto:${contactEmail}?subject=GraceNexa%20sales`}
               className="inline-flex min-h-12 touch-manipulation items-center justify-center gap-2 rounded-md bg-brand-blue px-7 text-sm font-extrabold !text-white no-underline shadow-[0_14px_28px_rgb(0_64_205/0.20)] transition-colors hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-blue/25"
             >
               Talk to sales
               <ArrowRight className="size-4" aria-hidden="true" />
             </a>
             <a
-              href="mailto:support@gracenexa.com"
+              href={`mailto:${contactEmail}?subject=GraceNexa%20support`}
               className="inline-flex min-h-12 touch-manipulation items-center justify-center rounded-md border border-brand-blue px-7 text-sm font-extrabold text-brand-blue no-underline transition-colors hover:bg-brand-blue hover:!text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-blue/20"
             >
               Get product support

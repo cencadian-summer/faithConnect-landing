@@ -1,3 +1,5 @@
+import { contactEmail } from '#/site-contact'
+
 export type ContactOption = {
   action: string
   description: string
@@ -12,7 +14,7 @@ export const contactOptions: ContactOption[] = [
     description:
       'Explore plans, rollout options, and the right setup for your church.',
     action: 'Contact sales',
-    email: 'sales@gracenexa.com',
+    email: contactEmail,
     iconSrc: '/images/home/reports.webp',
   },
   {
@@ -20,7 +22,7 @@ export const contactOptions: ContactOption[] = [
     description:
       'Get help with your GraceNexa workspace, access, or product questions.',
     action: 'Get support',
-    email: 'support@gracenexa.com',
+    email: contactEmail,
     iconSrc: '/images/home/message.webp',
   },
   {
@@ -28,7 +30,7 @@ export const contactOptions: ContactOption[] = [
     description:
       'Connect with us about networks, integrations, and ministry partnerships.',
     action: 'Discuss a partnership',
-    email: 'partners@gracenexa.com',
+    email: contactEmail,
     iconSrc: '/images/home/members.webp',
   },
 ]
