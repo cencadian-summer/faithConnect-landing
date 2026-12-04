@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router'
 import { Facebook, Instagram, Mail } from 'lucide-react'
+import { contactEmail } from '#/site-contact'
 
 const footerLinks = [
   { label: 'Home', href: '/' },
@@ -7,13 +8,14 @@ const footerLinks = [
   { label: 'Resources', href: '/resources' },
   { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
-  { label: 'Terms', href: '/terms' },
+  { label: 'Terms of Service', href: '/terms' },
+  { label: 'Privacy Policy', href: '/privacy' },
 ]
 
 const socialLinks = [
   { label: 'Facebook', href: 'https://www.facebook.com/', Icon: Facebook },
   { label: 'Instagram', href: 'https://www.instagram.com/', Icon: Instagram },
-  { label: 'Email', href: 'mailto:hello@gracenexa.com', Icon: Mail },
+  { label: 'Email', href: `mailto:${contactEmail}`, Icon: Mail },
 ]
 
 export function SiteFooter() {

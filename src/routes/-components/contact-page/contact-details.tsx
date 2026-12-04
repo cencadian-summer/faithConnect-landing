@@ -1,11 +1,12 @@
 import { Building2, Clock3, Mail, Phone } from 'lucide-react'
+import { contactEmail } from '#/site-contact'
 
 const companyDetails = [
   {
     icon: Mail,
     label: 'General inquiries',
-    value: 'hello@gracenexa.com',
-    href: 'mailto:hello@gracenexa.com',
+    value: contactEmail,
+    href: `mailto:${contactEmail}`,
   },
   {
     icon: Phone,

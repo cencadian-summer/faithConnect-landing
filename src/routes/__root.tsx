@@ -13,7 +13,6 @@ import {
   GoogleTagManagerPageView,
   GoogleTagManagerScript,
 } from '../integrations/analytics/google-tag-manager'
-import { PostHogAnalytics } from '../integrations/analytics/posthog'
 import { SiteFooter } from '#/components/site-footer'
 import { SiteHeader } from '#/components/site-header'
 
@@ -82,7 +81,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         <main>{children}</main>
         {isAuthRoute ? null : <SiteFooter />}
         <GoogleTagManagerPageView />
-        <PostHogAnalytics />
         <Scripts />
       </body>
     </html>

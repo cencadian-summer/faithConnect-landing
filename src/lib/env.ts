@@ -9,8 +9,6 @@ export const env = createEnv({
       .regex(/^GTM-[A-Z0-9]+$/)
       .optional(),
     VITE_SENTRY_DSN: z.url().optional(),
-    VITE_POSTHOG_KEY: z.string().min(1).optional(),
-    VITE_POSTHOG_HOST: z.url().optional(),
   },
   runtimeEnv: import.meta.env,
   emptyStringAsUndefined: true,
