@@ -5,9 +5,6 @@ import {
   createRootRouteWithContext,
   useRouterState,
 } from '@tanstack/react-router'
-import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
-
-import TanStackQueryDevtools from '../integrations/tanstack-query/devtools'
 import {
   GoogleTagManagerNoScript,
   GoogleTagManagerPageView,
@@ -68,19 +65,21 @@ function RootDocument({ children }: { children: React.ReactNode }) {
     '/forgot-password',
     '/reset-password',
   ].includes(pathname)
+  const isAccountDeletion =
+    pathname === '/delete-account' || pathname === '/delete-account/'
 
   return (
     <html lang="en">
       <head>
         <HeadContent />
-        <GoogleTagManagerScript />
+        {isAccountDeletion ? null : <GoogleTagManagerScript />}
       </head>
       <body>
-        <GoogleTagManagerNoScript />
+        {isAccountDeletion ? null : <GoogleTagManagerNoScript />}
         <SiteHeader />
         <main>{children}</main>
         {isAuthRoute ? null : <SiteFooter />}
-        <GoogleTagManagerPageView />
+        {isAccountDeletion ? null : <GoogleTagManagerPageView />}
         <Scripts />
       </body>
     </html>

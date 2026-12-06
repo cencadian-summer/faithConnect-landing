@@ -42,8 +42,6 @@ describe('GraceNexa legal documents', () => {
     expect(html).toContain('Google Tag Manager')
     expect(html).toContain('href="#account-deletion"')
     expect(html).toContain('id="account-deletion"')
-    expect(html).toContain(
-      'href="mailto:admin@cencadian.ca?subject=GraceNexa%20account%20deletion"',
-    )
+    expect(html).toContain('href="/delete-account"')
   })
 })

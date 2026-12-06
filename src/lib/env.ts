@@ -4,6 +4,7 @@ import { z } from 'zod'
 export const env = createEnv({
   clientPrefix: 'VITE_',
   client: {
+    VITE_GRACENEXA_API_URL: z.url().default('https://api.gracenexa.com'),
     VITE_GTM_CONTAINER_ID: z
       .string()
       .regex(/^GTM-[A-Z0-9]+$/)

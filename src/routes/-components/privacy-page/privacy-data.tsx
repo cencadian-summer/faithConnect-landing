@@ -227,18 +227,14 @@ export const privacySections: LegalSection[] = [
           where processing relies on your consent.
         </p>
         <p>
-          To request deletion of your GraceNexa account and associated personal
-          information, email{' '}
-          <a
-            href={`mailto:${contactEmail}?subject=GraceNexa%20account%20deletion`}
-          >
-            {contactEmail}
-          </a>{' '}
-          with the email address associated with your account. We may need to
-          verify your identity before acting on a request. For church-managed
-          records, such as attendance, family, or giving records, you can also
-          contact your church directly. Records that must be kept for the
-          purposes described above may be retained after account deletion.
+          To permanently remove your account and personal profile, open{' '}
+          <a href="/delete-account">Delete your GraceNexa account</a> or open
+          Delete account in the app’s Settings. Verify your identity and confirm
+          deletion. Account access and profile removal take effect when
+          GraceNexa confirms deletion. Church posts, payments, receipts, and
+          church-managed records such as attendance or family records are kept.
+          For questions about church-managed records, contact your church
+          directly.
         </p>
       </>
     ),
